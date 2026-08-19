@@ -1,0 +1,42 @@
+{
+  "target": "Exited",
+  "cat_cols": [
+    "Geography",
+    "Gender"
+  ],
+  "cont_cols": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary",
+    "Complain",
+    "Satisfaction Score",
+    "Card Type",
+    "Point Earned"
+  ],
+  "feature_cols": [
+    "CreditScore",
+    "Geography",
+    "Gender",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary",
+    "Complain",
+    "Satisfaction Score",
+    "Card Type",
+    "Point Earned"
+  ],
+  "n_features": 14,
+  "n_train": 8000,
+  "n_test": 2000,
+  "churn_ratio_train": 0.20375,
+  "churn_ratio_test": 0.204
+}

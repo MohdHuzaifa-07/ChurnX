@@ -1,0 +1,34 @@
+{
+  "target": "Churn",
+  "cat_cols": [
+    "PreferedOrderCat",
+    "MaritalStatus"
+  ],
+  "cont_cols": [
+    "Tenure",
+    "WarehouseToHome",
+    "NumberOfDeviceRegistered",
+    "SatisfactionScore",
+    "NumberOfAddress",
+    "Complain",
+    "DaySinceLastOrder",
+    "CashbackAmount"
+  ],
+  "feature_cols": [
+    "Tenure",
+    "WarehouseToHome",
+    "NumberOfDeviceRegistered",
+    "PreferedOrderCat",
+    "SatisfactionScore",
+    "MaritalStatus",
+    "NumberOfAddress",
+    "Complain",
+    "DaySinceLastOrder",
+    "CashbackAmount"
+  ],
+  "n_features": 10,
+  "n_train": 3152,
+  "n_test": 789,
+  "churn_ratio_train": 0.171002538071066,
+  "churn_ratio_test": 0.17110266159695817
+}

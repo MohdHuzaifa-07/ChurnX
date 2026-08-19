@@ -1,0 +1,26 @@
+# Secrets — never commit API keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large generated artifacts (uncomment if these get big / regenerable from scratch)
+# models/*.pkl
+# synthetic/*.csv
+# data/processed/

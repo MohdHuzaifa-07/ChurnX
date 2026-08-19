@@ -1,0 +1,9 @@
+Dataset,Metric,LGB,XGB,RF,MLP
+credit,F1,1.0,1.0,1.0,1.0
+credit,MCC,1.0,1.0,1.0,0.99
+ecommerce,F1,0.93,0.94,0.94,0.91
+ecommerce,MCC,0.75,0.79,0.79,0.69
+iranian,F1,0.96,0.96,0.97,0.96
+iranian,MCC,0.86,0.87,0.9,0.85
+telco,F1,0.77,0.77,0.78,0.78
+telco,MCC,0.48,0.48,0.48,0.44
