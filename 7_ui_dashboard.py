@@ -164,7 +164,7 @@ def encode_df(df):
     le = LabelEncoder()
     df = df.copy()
     for col in df.columns:
-        if df[col].dtype == "object":
+        if not pd.api.types.is_numeric_dtype(df[col]):
             df[col] = le.fit_transform(df[col].astype(str))
     return df
 
